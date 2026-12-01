@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+
+# Player builds (400 MB; rebuild with Offroad > Build macOS)
+/Build/
+
+# Unity: generated, machine-specific or rebuilt on import
+/snowrunner/[Ll]ibrary/
+/snowrunner/[Tt]emp/
+/snowrunner/[Oo]bj/
+/snowrunner/[Bb]uild/
+/snowrunner/[Bb]uilds/
+/snowrunner/[Ll]ogs/
+/snowrunner/[Uu]ser[Ss]ettings/
+/snowrunner/.vscode/
+/snowrunner/*.csproj
+/snowrunner/*.sln
+/snowrunner/*.slnx
+/snowrunner/*.suo
+/snowrunner/*.user
+/snowrunner/MemoryCaptures/
+/snowrunner/Recordings/
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Verification screenshots taken while testing (250 MB)
+/snowrunner/Assets/Screenshots/
+/snowrunner/Assets/Screenshots.meta
+
+# Crash and profiler dumps
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
