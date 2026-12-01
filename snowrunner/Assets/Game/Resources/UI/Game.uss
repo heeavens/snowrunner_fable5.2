@@ -1,0 +1,1363 @@
+:root {
+    --charcoal: #14161A;
+    --charcoal-a: rgba(16, 18, 21, 0.86);
+    --slate: #2A2F36;
+    --slate-a: rgba(36, 40, 46, 0.82);
+    --bone: #E9E4D8;
+    --ash: #9AA0A6;
+    --amber: #F0A830;
+    --rust: #C4502B;
+    --moss: #7FA35A;
+    --glacier: #7FB6D9;
+    --font-head: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    --font-body: url("project://database/Assets/Game/Resources/UI/PTSans-Regular.asset");
+    --font-body-bold: url("project://database/Assets/Game/Resources/UI/PTSans-Bold.asset");
+}
+
+.root {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSans-Regular.asset");
+    color: var(--bone);
+    font-size: 22px;
+}
+
+.layer {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.hidden {
+    display: none;
+}
+
+.head {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    letter-spacing: 1px;
+}
+
+.muted {
+    color: var(--ash);
+}
+
+.accent {
+    color: var(--amber);
+}
+
+.warn {
+    color: var(--rust);
+}
+
+.good {
+    color: var(--moss);
+}
+
+.shadow {
+    text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.8);
+}
+
+/* ------------------------------------------------------------ fade */
+
+.fade {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--charcoal);
+    opacity: 0;
+}
+
+/* ------------------------------------------------------------ title */
+
+.title-strip {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 900px;
+    background-image: url("project://database/Assets/Game/Resources/UI/fade_h.png");
+    -unity-background-image-tint-color: rgba(12, 13, 15, 0.92);
+    padding-left: 110px;
+    padding-top: 150px;
+}
+
+.title-bottom {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 260px;
+    background-image: url("project://database/Assets/Game/Resources/UI/fade_v.png");
+    -unity-background-image-tint-color: rgba(12, 13, 15, 0.8);
+}
+
+.logo {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 118px;
+    color: var(--bone);
+    letter-spacing: 6px;
+    -unity-text-align: middle-left;
+    text-shadow: 2px 4px 8px rgba(0, 0, 0, 0.9);
+    margin-bottom: -12px;
+}
+
+.logo-bar {
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 70px;
+}
+
+.logo-stroke {
+    width: 360px;
+    height: 46px;
+    background-image: url("project://database/Assets/Game/Resources/UI/brush.png");
+    -unity-background-image-tint-color: var(--amber);
+    justify-content: center;
+    padding-left: 18px;
+}
+
+.logo-sub {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 30px;
+    color: var(--charcoal);
+    letter-spacing: 4px;
+}
+
+.logo-region {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 26px;
+    color: var(--ash);
+    margin-left: 22px;
+    letter-spacing: 3px;
+}
+
+.menu {
+    width: 560px;
+}
+
+.menu-item {
+    flex-direction: row;
+    align-items: center;
+    height: 62px;
+    margin-bottom: 6px;
+    padding-left: 18px;
+    padding-right: 18px;
+    background-color: rgba(0, 0, 0, 0);
+    border-left-width: 4px;
+    border-left-color: rgba(0, 0, 0, 0);
+    transition-duration: 0.12s;
+}
+
+.menu-item__label {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 36px;
+    color: var(--bone);
+    letter-spacing: 2px;
+    flex-grow: 1;
+    transition-duration: 0.12s;
+}
+
+.menu-item__value {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 30px;
+    color: var(--amber);
+    flex-direction: row;
+    align-items: center;
+}
+
+.menu-item--focused {
+    background-color: rgba(240, 168, 48, 0.16);
+    border-left-color: var(--amber);
+    translate: 10px 0;
+}
+
+.menu-item--focused > .menu-item__label {
+    color: var(--amber);
+}
+
+.menu-item--disabled > .menu-item__label {
+    color: #5D6167;
+}
+
+.menu-small > .menu-item {
+    height: 52px;
+}
+
+.menu-small .menu-item__label {
+    font-size: 28px;
+}
+
+.title-footer {
+    position: absolute;
+    left: 110px;
+    bottom: 42px;
+    flex-direction: row;
+}
+
+.version {
+    position: absolute;
+    right: 40px;
+    bottom: 36px;
+    font-size: 18px;
+    color: var(--ash);
+}
+
+/* ------------------------------------------------------------ generic panels */
+
+.dim {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(8, 9, 11, 0.72);
+}
+
+.panel {
+    background-color: var(--charcoal-a);
+    border-left-width: 1px;
+    border-right-width: 1px;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    border-left-color: rgba(255, 255, 255, 0.06);
+    border-right-color: rgba(255, 255, 255, 0.06);
+    border-top-color: rgba(255, 255, 255, 0.06);
+    border-bottom-color: rgba(255, 255, 255, 0.06);
+    padding: 26px;
+}
+
+.grunge {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url("project://database/Assets/Game/Resources/UI/grunge.png");
+    -unity-background-image-tint-color: rgba(255, 255, 255, 0.05);
+    background-repeat: repeat repeat;
+    background-size: 512px 512px;
+}
+
+.screen-header {
+    flex-direction: row;
+    align-items: center;
+    height: 88px;
+    margin-bottom: 18px;
+}
+
+.screen-title-wrap {
+    height: 70px;
+    min-width: 420px;
+    background-image: url("project://database/Assets/Game/Resources/UI/brush.png");
+    -unity-background-image-tint-color: var(--amber);
+    justify-content: center;
+    padding-left: 26px;
+    padding-right: 120px;
+}
+
+.screen-title {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 46px;
+    color: var(--charcoal);
+    letter-spacing: 3px;
+}
+
+.screen-sub {
+    white-space: nowrap;
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 26px;
+    color: var(--bone);
+    margin-left: 26px;
+    letter-spacing: 2px;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+}
+
+.h1 {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 40px;
+    letter-spacing: 2px;
+    color: var(--bone);
+}
+
+.h2 {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 28px;
+    letter-spacing: 1px;
+    color: var(--bone);
+}
+
+.h3 {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 22px;
+    letter-spacing: 2px;
+    color: var(--ash);
+}
+
+.body {
+    font-size: 21px;
+    white-space: normal;
+    color: #D3CEC2;
+}
+
+.small {
+    font-size: 17px;
+}
+
+.money {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 32px;
+    color: var(--amber);
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+}
+
+.sep {
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin-top: 14px;
+    margin-bottom: 14px;
+}
+
+.hrow {
+    flex-direction: row;
+    align-items: center;
+}
+
+.grow {
+    flex-grow: 1;
+}
+
+.footer-hints {
+    position: absolute;
+    left: 60px;
+    right: 60px;
+    bottom: 26px;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.key-hint {
+    flex-direction: row;
+    align-items: center;
+    margin-left: 26px;
+}
+
+.key {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSans-Bold.asset");
+    font-size: 16px;
+    color: var(--charcoal);
+    background-color: var(--bone);
+    border-radius: 4px;
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    margin-right: 8px;
+    min-width: 26px;
+    -unity-text-align: middle-center;
+}
+
+.key-label {
+    font-size: 19px;
+    color: var(--bone);
+}
+
+/* ------------------------------------------------------------ tabs and lists */
+
+.tabs {
+    flex-direction: row;
+    margin-bottom: 14px;
+}
+
+.tab {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 26px;
+    color: var(--ash);
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    border-bottom-width: 3px;
+    border-bottom-color: rgba(0, 0, 0, 0);
+    letter-spacing: 1px;
+}
+
+.tabs--panel {
+    background-color: var(--charcoal-a);
+    padding: 4px 6px;
+    border-radius: 2px;
+}
+
+.tab--active {
+    color: var(--bone);
+    border-bottom-color: var(--amber);
+}
+
+.list {
+    flex-grow: 1;
+}
+
+.row {
+    flex-direction: row;
+    align-items: center;
+    min-height: 58px;
+    padding-left: 14px;
+    padding-right: 14px;
+    margin-bottom: 4px;
+    background-color: rgba(255, 255, 255, 0.04);
+    border-left-width: 4px;
+    border-left-color: rgba(0, 0, 0, 0);
+    transition-duration: 0.1s;
+}
+
+.row--selected {
+    background-color: rgba(240, 168, 48, 0.17);
+    border-left-color: var(--amber);
+}
+
+.row--locked {
+    opacity: 0.55;
+}
+
+.row__icon {
+    width: 34px;
+    height: 34px;
+    margin-right: 14px;
+    -unity-background-image-tint-color: var(--bone);
+}
+
+.row__title {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 25px;
+    color: var(--bone);
+}
+
+.row__meta {
+    font-size: 17px;
+    color: var(--ash);
+}
+
+.row__price {
+    white-space: nowrap;
+    flex-shrink: 0;
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 25px;
+    color: var(--amber);
+    margin-left: 12px;
+}
+
+.badge {
+    white-space: nowrap;
+    flex-shrink: 0;
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 16px;
+    color: var(--charcoal);
+    background-color: var(--moss);
+    padding-left: 8px;
+    padding-right: 8px;
+    border-radius: 3px;
+    margin-left: 10px;
+}
+
+.badge--amber {
+    background-color: var(--amber);
+}
+
+.badge--rust {
+    background-color: var(--rust);
+    color: var(--bone);
+}
+
+.badge--ash {
+    background-color: #5D6167;
+    color: var(--bone);
+}
+
+.stat {
+    margin-bottom: 12px;
+}
+
+.stat__head {
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.stat__label {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 20px;
+    color: var(--ash);
+    letter-spacing: 1px;
+    flex-shrink: 0;
+    white-space: nowrap;
+    margin-right: 12px;
+}
+
+.stat__value {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 20px;
+    color: var(--bone);
+    flex-shrink: 1;
+    -unity-text-align: upper-right;
+}
+
+.stat__bar {
+    height: 8px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin-top: 4px;
+    flex-direction: row;
+}
+
+.stat__fill {
+    background-color: var(--bone);
+    height: 100%;
+}
+
+.stat__delta {
+    background-color: var(--moss);
+    height: 100%;
+}
+
+.stat__delta--neg {
+    background-color: var(--rust);
+}
+
+.btn {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 26px;
+    color: var(--charcoal);
+    background-color: var(--amber);
+    padding-left: 22px;
+    padding-right: 22px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    margin-right: 12px;
+    -unity-text-align: middle-center;
+    letter-spacing: 1px;
+    transition-duration: 0.1s;
+}
+
+.btn--ghost {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: var(--bone);
+}
+
+.btn--disabled {
+    background-color: rgba(255, 255, 255, 0.06);
+    color: #6B6F75;
+}
+
+.btn--focused {
+    scale: 1.04 1.04;
+}
+
+/* ------------------------------------------------------------ HUD */
+
+.hud {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.hud-truck {
+    position: absolute;
+    left: 40px;
+    top: 34px;
+    width: 460px;
+    padding: 16px;
+    padding-left: 22px;
+    background-image: url("project://database/Assets/Game/Resources/UI/fade_h.png");
+    -unity-background-image-tint-color: rgba(10, 11, 13, 0.82);
+}
+
+.hud-truck__name {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 38px;
+    color: var(--bone);
+    margin-bottom: 6px;
+}
+
+.hud-truck__stat {
+    flex-direction: row;
+    align-items: center;
+    height: 26px;
+}
+
+.hud-truck__label {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 19px;
+    color: var(--bone);
+    width: 210px;
+    letter-spacing: 1px;
+}
+
+.hud-truck__bar {
+    width: 120px;
+    height: 7px;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.hud-truck__fill {
+    height: 100%;
+    background-color: var(--bone);
+}
+
+.hud-truck__grade {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 19px;
+    margin-left: 10px;
+    color: var(--amber);
+}
+
+.hud-fuel {
+    position: absolute;
+    left: 50px;
+    bottom: 48px;
+    width: 330px;
+}
+
+.fuel-row {
+    flex-direction: row;
+    align-items: flex-end;
+}
+
+.fuel-icon {
+    width: 56px;
+    height: 56px;
+    background-image: url("project://database/Assets/Game/Resources/UI/Icons/fuel.png");
+    -unity-background-image-tint-color: var(--bone);
+    margin-right: 8px;
+}
+
+.fuel-value {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 32px;
+    color: var(--bone);
+}
+
+.fuel-cap {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 22px;
+    color: var(--ash);
+    margin-left: 2px;
+    margin-bottom: 3px;
+}
+
+.fuel-rate {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 26px;
+    color: var(--bone);
+    margin-left: 34px;
+}
+
+.fuel-bar {
+    height: 6px;
+    background-color: rgba(255, 255, 255, 0.18);
+    margin-top: 4px;
+    margin-left: 62px;
+}
+
+.fuel-fill {
+    height: 100%;
+    background-color: var(--bone);
+}
+
+.fuel-fill--low {
+    background-color: var(--rust);
+}
+
+.dmg-row {
+    flex-direction: row;
+    margin-top: 12px;
+}
+
+.dmg {
+    width: 56px;
+    align-items: center;
+    margin-right: 6px;
+}
+
+.dmg__icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    background-color: rgba(10, 11, 13, 0.7);
+    border-left-width: 2px;
+    border-right-width: 2px;
+    border-top-width: 2px;
+    border-bottom-width: 2px;
+    border-left-color: rgba(233, 228, 216, 0.6);
+    border-right-color: rgba(233, 228, 216, 0.6);
+    border-top-color: rgba(233, 228, 216, 0.6);
+    border-bottom-color: rgba(233, 228, 216, 0.6);
+    -unity-background-image-tint-color: var(--bone);
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.dmg--bad > .dmg__icon {
+    border-left-color: var(--rust);
+    border-right-color: var(--rust);
+    border-top-color: var(--rust);
+    border-bottom-color: var(--rust);
+    -unity-background-image-tint-color: var(--rust);
+}
+
+.dmg__val {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 17px;
+    color: var(--bone);
+}
+
+.hud-drive {
+    position: absolute;
+    right: 46px;
+    bottom: 44px;
+    width: 300px;
+    align-items: flex-end;
+}
+
+.chip {
+    flex-direction: row;
+    align-items: center;
+    width: 270px;
+    height: 46px;
+    margin-bottom: 8px;
+    padding-left: 14px;
+    padding-right: 8px;
+    background-color: rgba(10, 11, 13, 0.6);
+    border-left-width: 3px;
+    border-left-color: rgba(255, 255, 255, 0.15);
+}
+
+.chip--on {
+    background-color: rgba(10, 11, 13, 0.92);
+    border-left-color: var(--moss);
+}
+
+.chip--na {
+    opacity: 0.35;
+}
+
+.chip__label {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 22px;
+    color: var(--ash);
+    flex-grow: 1;
+    letter-spacing: 1px;
+}
+
+.chip--on > .chip__label {
+    color: var(--bone);
+}
+
+.chip__icon {
+    width: 32px;
+    height: 32px;
+    -unity-background-image-tint-color: var(--ash);
+}
+
+.chip--on > .chip__icon {
+    -unity-background-image-tint-color: var(--moss);
+}
+
+.chip__key {
+    font-size: 14px;
+    color: var(--ash);
+    width: 46px;
+    -unity-text-align: middle-right;
+}
+
+.gear-panel {
+    flex-direction: row;
+    align-items: flex-end;
+    margin-top: 6px;
+}
+
+.speed {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 44px;
+    color: var(--bone);
+    -unity-text-align: lower-right;
+    margin-right: 18px;
+}
+
+.speed-unit {
+    font-size: 18px;
+    color: var(--ash);
+}
+
+.gear-gate {
+    width: 150px;
+    height: 120px;
+    background-color: rgba(10, 11, 13, 0.6);
+    border-radius: 60px;
+}
+
+.gear-cell {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border-radius: 15px;
+    border-left-width: 2px;
+    border-right-width: 2px;
+    border-top-width: 2px;
+    border-bottom-width: 2px;
+    border-left-color: var(--ash);
+    border-right-color: var(--ash);
+    border-top-color: var(--ash);
+    border-bottom-color: var(--ash);
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 16px;
+    color: var(--ash);
+    -unity-text-align: middle-center;
+}
+
+.gear-cell--on {
+    background-color: var(--bone);
+    color: var(--charcoal);
+    border-left-color: var(--bone);
+    border-right-color: var(--bone);
+    border-top-color: var(--bone);
+    border-bottom-color: var(--bone);
+}
+
+.gear-line {
+    position: absolute;
+    background-color: var(--ash);
+}
+
+.gear-label {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 30px;
+    color: var(--bone);
+    margin-top: 4px;
+    -unity-text-align: middle-right;
+}
+
+.rpm-bar {
+    width: 150px;
+    height: 5px;
+    background-color: rgba(255, 255, 255, 0.15);
+    margin-top: 6px;
+}
+
+.rpm-fill {
+    height: 100%;
+    background-color: var(--amber);
+}
+
+.tracker {
+    position: absolute;
+    right: 46px;
+    top: 40px;
+    width: 470px;
+    align-items: flex-end;
+}
+
+.tracker__title {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 32px;
+    color: var(--amber);
+    -unity-text-align: middle-right;
+    text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.9);
+}
+
+.tracker__row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    margin-top: 4px;
+}
+
+.tracker__text {
+    font-size: 21px;
+    color: var(--bone);
+    -unity-text-align: middle-right;
+    text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.9);
+}
+
+.tracker__done {
+    color: var(--moss);
+}
+
+.tracker__icon {
+    width: 22px;
+    height: 22px;
+    margin-left: 8px;
+    -unity-background-image-tint-color: var(--bone);
+}
+
+.compass {
+    position: absolute;
+    left: 660px;
+    right: 660px;
+    top: 26px;
+    height: 34px;
+    overflow: hidden;
+    background-image: url("project://database/Assets/Game/Resources/UI/fade_v.png");
+    -unity-background-image-tint-color: rgba(10, 11, 13, 0.55);
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(233, 228, 216, 0.25);
+}
+
+.compass__tick {
+    position: absolute;
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 20px;
+    color: var(--bone);
+    width: 40px;
+    margin-left: -20px;
+    -unity-text-align: middle-center;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.9);
+}
+
+.compass__marker {
+    position: absolute;
+    width: 22px;
+    height: 22px;
+    margin-left: -11px;
+    top: 6px;
+    background-image: url("project://database/Assets/Game/Resources/UI/Icons/waypoint.png");
+    -unity-background-image-tint-color: var(--amber);
+}
+
+.compass__dist {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 18px;
+    color: var(--amber);
+    -unity-text-align: middle-center;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.9);
+}
+
+.prompts {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 140px;
+    align-items: center;
+}
+
+.prompt {
+    flex-direction: row;
+    align-items: center;
+    background-color: rgba(10, 11, 13, 0.82);
+    padding-left: 16px;
+    padding-right: 20px;
+    height: 48px;
+    margin-bottom: 6px;
+}
+
+.prompt--disabled {
+    opacity: 0.6;
+}
+
+.prompt__text {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 24px;
+    color: var(--bone);
+    letter-spacing: 1px;
+}
+
+.winch-marker {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    margin-left: -15px;
+    margin-top: -15px;
+    border-radius: 15px;
+    background-color: rgba(233, 228, 216, 0.85);
+    border-left-width: 3px;
+    border-right-width: 3px;
+    border-top-width: 3px;
+    border-bottom-width: 3px;
+    border-left-color: rgba(20, 22, 26, 0.8);
+    border-right-color: rgba(20, 22, 26, 0.8);
+    border-top-color: rgba(20, 22, 26, 0.8);
+    border-bottom-color: rgba(20, 22, 26, 0.8);
+}
+
+.winch-marker--sel {
+    width: 46px;
+    height: 46px;
+    margin-left: -23px;
+    margin-top: -23px;
+    border-radius: 23px;
+    background-color: var(--amber);
+}
+
+.winch-label {
+    position: absolute;
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 20px;
+    color: var(--amber);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.9);
+}
+
+.winch-bar {
+    position: absolute;
+    left: 760px;
+    right: 760px;
+    bottom: 230px;
+    height: 8px;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.winch-fill {
+    height: 100%;
+    background-color: var(--amber);
+}
+
+.depth {
+    position: absolute;
+    left: 50px;
+    bottom: 230px;
+    flex-direction: row;
+    align-items: center;
+    background-color: rgba(10, 11, 13, 0.7);
+    padding-left: 10px;
+    padding-right: 14px;
+    height: 42px;
+}
+
+.depth__icon {
+    width: 26px;
+    height: 26px;
+    margin-right: 8px;
+    background-image: url("project://database/Assets/Game/Resources/UI/Icons/water.png");
+    -unity-background-image-tint-color: var(--glacier);
+}
+
+.depth__text {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 22px;
+    color: var(--glacier);
+}
+
+.depth--danger > .depth__text {
+    color: var(--rust);
+}
+
+.toasts {
+    position: absolute;
+    left: 640px;
+    right: 640px;
+    top: 120px;
+    align-items: center;
+}
+
+.toast {
+    width: 640px;
+    background-color: rgba(12, 13, 15, 0.9);
+    border-top-width: 3px;
+    border-top-color: var(--amber);
+    padding: 14px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-bottom: 8px;
+    opacity: 0;
+    translate: 0 -20px;
+    transition-duration: 0.3s;
+}
+
+.toast--in {
+    opacity: 1;
+    translate: 0 0;
+}
+
+.toast__title {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 28px;
+    color: var(--amber);
+    -unity-text-align: middle-center;
+    letter-spacing: 2px;
+}
+
+.toast__body {
+    font-size: 20px;
+    color: var(--bone);
+    white-space: normal;
+    -unity-text-align: middle-center;
+}
+
+.message {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 205px;
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 26px;
+    color: var(--bone);
+    -unity-text-align: middle-center;
+    text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.9);
+    opacity: 0;
+    transition-duration: 0.25s;
+}
+
+.message--in {
+    opacity: 1;
+}
+
+.hint-panel {
+    position: absolute;
+    left: 40px;
+    top: 240px;
+    width: 330px;
+    padding: 12px;
+    background-color: rgba(10, 11, 13, 0.55);
+}
+
+.hint-line {
+    flex-direction: row;
+    align-items: center;
+    height: 30px;
+}
+
+/* ------------------------------------------------------------ map */
+
+.map-screen {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    flex-direction: row;
+    background-color: rgba(10, 11, 13, 0.95);
+}
+
+.map-view {
+    flex-grow: 1;
+    overflow: hidden;
+    margin: 30px;
+    margin-right: 0;
+    background-color: #1A1C1F;
+}
+
+.map-canvas {
+    position: absolute;
+    width: 1600px;
+    height: 1600px;
+    transform-origin: 0 0;
+}
+
+.map-image {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.map-icon {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    margin-left: -15px;
+    margin-top: -15px;
+    background-color: rgba(18, 20, 23, 0.85);
+    border-radius: 15px;
+    border-left-width: 2px;
+    border-right-width: 2px;
+    border-top-width: 2px;
+    border-bottom-width: 2px;
+}
+
+.map-icon__img {
+    position: absolute;
+    left: 4px;
+    top: 4px;
+    right: 4px;
+    bottom: 4px;
+}
+
+.map-icon--player {
+    width: 38px;
+    height: 38px;
+    margin-left: -19px;
+    margin-top: -19px;
+    border-radius: 19px;
+    background-color: var(--amber);
+    border-left-color: var(--charcoal);
+    border-right-color: var(--charcoal);
+    border-top-color: var(--charcoal);
+    border-bottom-color: var(--charcoal);
+}
+
+.map-icon--tracked {
+    width: 40px;
+    height: 40px;
+    margin-left: -20px;
+    margin-top: -20px;
+    border-radius: 20px;
+}
+
+.map-label {
+    position: absolute;
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 22px;
+    color: rgba(30, 30, 30, 0.75);
+    letter-spacing: 3px;
+    -unity-text-align: middle-center;
+    width: 300px;
+    margin-left: -150px;
+}
+
+.map-tooltip {
+    position: absolute;
+    background-color: rgba(12, 13, 15, 0.92);
+    padding: 8px;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+.map-side {
+    width: 640px;
+    margin: 30px;
+    padding: 24px;
+    background-color: var(--charcoal-a);
+}
+
+.map-region {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 40px;
+    color: var(--bone);
+}
+
+.objective {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 6px;
+}
+
+.objective__icon {
+    width: 22px;
+    height: 22px;
+    margin-right: 10px;
+    -unity-background-image-tint-color: var(--ash);
+}
+
+.objective--done > .objective__icon {
+    -unity-background-image-tint-color: var(--moss);
+}
+
+.objective--done > Label {
+    color: var(--moss);
+}
+
+/* ------------------------------------------------------------ garage / cargo */
+
+.garage {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.garage-left {
+    position: absolute;
+    left: 40px;
+    top: 40px;
+    bottom: 90px;
+    width: 600px;
+}
+
+.garage-right {
+    position: absolute;
+    right: 40px;
+    top: 140px;
+    width: 460px;
+}
+
+.garage-list {
+    margin-top: 10px;
+    padding: 18px;
+    background-color: var(--charcoal-a);
+    flex-grow: 1;
+}
+
+.slots {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.slot {
+    width: 60px;
+    height: 40px;
+    margin-right: 6px;
+    margin-bottom: 6px;
+    background-color: rgba(255, 255, 255, 0.07);
+    border-left-width: 1px;
+    border-right-width: 1px;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    border-left-color: rgba(255, 255, 255, 0.2);
+    border-right-color: rgba(255, 255, 255, 0.2);
+    border-top-color: rgba(255, 255, 255, 0.2);
+    border-bottom-color: rgba(255, 255, 255, 0.2);
+}
+
+.slot--filled {
+    background-color: rgba(240, 168, 48, 0.55);
+    border-left-color: var(--amber);
+    border-right-color: var(--amber);
+    border-top-color: var(--amber);
+    border-bottom-color: var(--amber);
+}
+
+.dialog {
+    position: absolute;
+    left: 610px;
+    right: 610px;
+    top: 380px;
+    padding: 30px;
+    background-color: rgba(14, 15, 18, 0.96);
+    border-top-width: 4px;
+    border-top-color: var(--amber);
+}
+
+.credits-scroll {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    align-items: center;
+}
+
+.credit-head {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 28px;
+    color: var(--amber);
+    margin-top: 40px;
+    letter-spacing: 3px;
+    -unity-text-align: middle-center;
+}
+
+.credit-line {
+    font-size: 21px;
+    color: var(--bone);
+    -unity-text-align: middle-center;
+    margin-top: 6px;
+    white-space: normal;
+    width: 1100px;
+}
+
+.ending-title {
+    -unity-font-definition: url("project://database/Assets/Game/Resources/UI/PTSansNarrow-Bold.asset");
+    font-size: 90px;
+    color: var(--amber);
+    -unity-text-align: middle-center;
+    letter-spacing: 6px;
+    text-shadow: 2px 4px 8px rgba(0, 0, 0, 0.9);
+}
